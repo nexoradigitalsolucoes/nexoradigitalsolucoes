@@ -1,77 +1,58 @@
 <div align="center">
 
+<img src="logo.png" width="150" alt="Nexora Digital">
+
 # NEXORA DIGITAL
 
 ### Desenvolvimento Web & Soluções Digitais
 
-Criamos experiências digitais que aproximam empresas e pessoas.
+Sites profissionais para empresas que querem crescer no digital.
 
-[![Email](https://img.shields.io/badge/Contato-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nexoradigital.solucoes@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nexoradigitalsolucoes)
+[![WhatsApp](https://img.shields.io/badge/FALE_CONOSCO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949)
 
 </div>
 
 ---
 
-## Sobre a Nexora
+## Sobre nós
 
 A **Nexora Digital** é um estúdio de desenvolvimento web
-localizado em Condeúba, Bahia, com atendimento em todo o Brasil.
+especializado na criação de sites modernos, responsivos
+e personalizados para empresas e empreendedores.
 
-Desenvolvemos sites personalizados para empresas e empreendedores,
-com foco em design moderno, desempenho e facilidade de navegação.
+Atendemos clientes em todo o Brasil, com foco em qualidade,
+desempenho e experiência do usuário.
 
 ## Nossos serviços
 
 | Serviço | Descrição |
 | :--- | :--- |
-| Sites institucionais | Apresentação profissional da sua empresa |
-| Landing pages | Páginas voltadas à captação de clientes |
-| Cardápios digitais | Catálogos interativos com pedidos via WhatsApp |
-| Portfólios | Apresentação de trabalhos e serviços |
-| Manutenção | Atualizações e melhorias em sites |
-| Design responsivo | Interfaces adaptadas a diferentes dispositivos |
+| Sites institucionais | Presença digital profissional |
+| Landing Pages | Captação de clientes |
+| Cardápios digitais | Pedidos integrados ao WhatsApp |
+| Portfólios | Apresentação de trabalhos |
+| Manutenção | Atualizações e melhorias |
+| Design responsivo | Compatibilidade com diferentes dispositivos |
 
-## Tecnologias e ferramentas
+## Tecnologias
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,cloudflare&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, VS Code e Cloudflare" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,cloudflare&theme=dark" />
 
 </div>
 
-## Como trabalhamos
-
-**01 — Planejamento**  
-Entendemos seu negócio, seus objetivos e seu público.
-
-**02 — Design**  
-Criamos uma identidade visual alinhada à sua marca.
-
-**03 — Desenvolvimento**  
-Construímos páginas responsivas, rápidas e funcionais.
-
-**04 — Publicação**  
-Realizamos os testes finais e colocamos seu site no ar.
-
 ---
-
-## Vamos desenvolver seu projeto?
-
-Entre em contato para solicitar um orçamento personalizado.
-
-- **E-mail:** nexoradigital.solucoes@gmail.com
-- **Localização:** Condeúba, Bahia — Brasil
-- **Atendimento:** Nacional e remoto
 
 <div align="center">
 
-[![Orçamento](https://img.shields.io/badge/SOLICITAR_ORÇAMENTO-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nexoradigital.solucoes@gmail.com?subject=Solicitacao%20de%20Orcamento)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949?text=Ol%C3%A1%2C%20conheci%20a%20Nexora%20Digital%20pelo%20GitHub%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.)
+## Vamos desenvolver seu projeto?
 
----
+Solicite um orçamento personalizado e sem compromisso.
 
-**NEXORA DIGITAL**
+[![WhatsApp](https://img.shields.io/badge/SOLICITAR_ORÇAMENTO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949?text=Ol%C3%A1%2C%20conheci%20a%20Nexora%20Digital%20pelo%20GitHub%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.)
+
+**Condeúba, Bahia • Atendimento em todo o Brasil**
 
 <sub>© 2026 Nexora Digital. Todos os direitos reservados.</sub>
 
