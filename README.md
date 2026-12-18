@@ -8,7 +8,7 @@
 
 Sites profissionais para empresas que querem crescer no digital.
 
-[![WhatsApp]([https://img.shields.io/badge/FALE_CONOSCO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949](https://img.shields.io/badge/SOLICITAR_ORÇAMENTO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949?text=Ol%C3%A1%2C%20conheci%20a%20Nexora%20Digital%20pelo%20GitHub%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.))
+[![WhatsApp](https://img.shields.io/badge/FALE_CONOSCO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949](https://img.shields.io/badge/SOLICITAR_ORÇAMENTO-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511980918949?text=Ol%C3%A1%2C%20conheci%20a%20Nexora%20Digital%20pelo%20GitHub%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.))
 
 </div>
 
